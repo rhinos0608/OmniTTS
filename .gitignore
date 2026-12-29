@@ -3,3 +3,7 @@ __pycache__/
 *$py.class
 output_temp/
 cache/
+
+# Local Python environment and OS metadata
+.venv/
+.DS_Store
